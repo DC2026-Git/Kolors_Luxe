@@ -1,0 +1,5 @@
+import React from "react";
+import Header from "@/components/layout/Header";
+import Footer from "@/components/layout/Footer";
+import { site } from "@/config/site";
+export default function Privacy() {return <><Header/><main className="container mx-auto px-6 pt-36 pb-20 max-w-3xl"><h1 className="text-4xl font-bold mb-6">Enquiry privacy notice</h1><p className="mb-4">When you send an enquiry, Kolors Luxe uses your contact and appointment details to respond and coordinate your request. The form is hosted by LeadConnector, which processes the information you submit. Please do not put detailed medical records in the general enquiry form.</p><p className="mb-4">For questions about an enquiry, contact <a className="underline" href={`mailto:${site.email}`}>{site.email}</a>. Ask your treating clinic for its medical records and privacy information before providing clinical documents.</p><p>For information about how your enquiry is handled, or to request an update to your contact details, email the address above.</p></main><Footer/></>};
